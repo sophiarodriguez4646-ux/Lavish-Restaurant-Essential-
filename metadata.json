@@ -1,0 +1,8 @@
+{
+  "name": "Maison Élaré Studio",
+  "description": "Intimate seasonal tasting room, open-fire gastronomy, and private culinary studio in Brooklyn founded by Amelia Laurent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
